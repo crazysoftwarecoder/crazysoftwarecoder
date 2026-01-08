@@ -1,12 +1,12 @@
 # Hi, I'm Ashwanth Fernando
 
-**Principal Software Engineer** | Sydney, Australia
+**Software Engineer** | Sydney, Australia
 
-I'm a hands-on principal-level engineer and architect with 15+ years of experience building and scaling distributed systems at **Apple**, **Canva**, **eBay**, **Atlassian**, and **Walmart**. I focus on reliability, performance, and business impact for multi-million-user products.
+I'm a software engineer and architect with 15+ years of experience building and scaling distributed systems at **Apple**, **Canva**, **eBay**, **Atlassian**, and **Walmart**. I focus on building (most importantly), reliability, performance, and business impact for products of all shapes and sizes. I've alternated between being a wagie and working on contracting gigs with different clients.
 
 ## What I Do
 
-I build high-throughput, low-latency platforms with consistent-hashing topologies, focusing on scalability, extensibility, resilience, and automated delivery. Currently running **Tentacle Software**, a boutique engineering consultancy where I bring global experience across project management, coding, and DevOps.
+I build high-throughput, low-latency platforms with consistent-hashing topologies, focusing on scalability, extensibility, resilience, and automated delivery. Currently running **Tentacle Software**, a boutique engineering consultancy where I bring my experience across many of the top companies in the world to clients that wish to uplevel their engineering efforts and software.
 
 ### Current Focus Areas
 - Instruction Fine Tuning for LLMs
