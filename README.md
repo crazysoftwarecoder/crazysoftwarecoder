@@ -64,4 +64,4 @@ DevOps:         Kubernetes, Helm, Terraform, Spinnaker, ArgoCD
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/ashwanthf)
-- Email: ashwanthfernando@gmail.com
+- Email: ashyferny@gmail.com
